@@ -239,7 +239,9 @@
     "stars_at_planning": 27419,
     "task": "Take the vocals out of any song: instant karaoke.",
     "cta_word": "KARAOKE",
-    "status": "planned"
+    "status": "queued",
+    "nuelink_post_id": 5429781,
+    "stars_at_run": 27443
   },
   {
     "ep": 20,
