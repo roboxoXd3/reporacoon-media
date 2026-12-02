@@ -286,7 +286,10 @@
   "stars_at_planning": 7500,
   "task": "Your screen writes your work diary for you.",
   "cta_word": "DIARY",
-  "status": "planned"
+  "status": "queued",
+  "nuelink_post_id": 5452766,
+  "stars_at_run": 7526,
+  "note": "README: open source, MIT, macOS 14+. Pricing page: Free with local AI or own API key; Pro ($20/mo managed AI) is optional, said so on screen and in caption. Screenshots from README (daily.png, hero gif frame)."
  },
  {
   "ep": 23,
