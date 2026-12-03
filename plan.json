@@ -302,7 +302,10 @@
   "stars_at_planning": 9809,
   "task": "Build a NASA-style Mars rover at home.",
   "cta_word": "ROVER",
-  "status": "planned"
+  "status": "queued",
+  "nuelink_post_id": 5460496,
+  "stars_at_run": 9814,
+  "note": "README: build-it-yourself 6-wheel rover, rocker-bogie, Raspberry Pi brain, COTS parts, no metal machining for base, ~$1600 parts, 100+ person-hours, OSHW certified. LICENSE: Apache-2.0. Photo: README images/osr-side-outside.jpg."
  },
  {
   "ep": 24,
