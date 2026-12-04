@@ -317,7 +317,14 @@
   "post_date": "2026-12-08",
   "task": "Three free Android apps that feel like cheat codes.",
   "cta_word": "ANDROID",
-  "status": "planned"
+  "status": "queued",
+  "nuelink_post_id": 5468521,
+  "stars_at_run": {
+   "ImranR98/Obtainium": 22242,
+   "aistra0528/Hail": 7611,
+   "organicmaps/organicmaps": 16244
+  },
+  "note": "Intern-first hook ('phone itna smooth kaise?'). READMEs: Obtainium installs/updates apps from release pages (GitHub, GitLab, F-Droid...) with notifications, GPL-3.0; Hail freezes apps (disable/hide/suspend), needs Shizuku/root etc (said on screen), GPL-3.0; Organic Maps offline maps + navigation, no ads/tracking, Apache-2.0. Only GitHub/F-Droid sources mentioned for Obtainium. Screenshots from each README."
  },
  {
   "ep": 25,
