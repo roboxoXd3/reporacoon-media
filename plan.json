@@ -350,9 +350,11 @@
   "language": "hinglish",
   "task": "Same photo five times? One scan finds duplicates, similar photos, big files, empty folders.",
   "cta_word": "SPACE",
-  "status": "planned",
+  "status": "queued",
   "stars_at_run": 35829,
-  "note": "Replaces skipped oomwoo. README: Krokiet is the new GUI (Czkawka GTK superseded); free, open source, no ads; Linux/Windows/macOS; duplicates, similar images (different resolution/watermarks), big files, empty folders; no internet access, no stats. Code MIT, Krokiet GPL-3.0-only. Screenshot: README Krokiet image."
+  "note": "Replaces skipped oomwoo. README: Krokiet is the new GUI (Czkawka GTK superseded); free, open source, no ads; Linux/Windows/macOS; duplicates, similar images (different resolution/watermarks), big files, empty folders; no internet access, no stats. Code MIT, Krokiet GPL-3.0-only. Screenshot: README Krokiet image.",
+  "post_date": "2026-12-09",
+  "nuelink_post_id": 5482817
  },
  {
   "ep": 26,
@@ -363,8 +365,10 @@
   "language": "hinglish",
   "task": "80 apps on the laptop, half never opened. Remove them in bulk.",
   "cta_word": "UNINSTALL",
-  "status": "planned",
+  "status": "queued",
   "stars_at_run": 23033,
-  "note": "README: free program uninstaller, removes many apps with minimal input, cleans leftovers, Steam + Windows Store apps, Apache 2.0, Windows only (v6: Windows 10+). Repo says looking for maintainers but active. Screenshots: gh-pages assets/1.png, 4.png. '80 apps' is the intern's story, not a tool claim."
+  "note": "README: free program uninstaller, removes many apps with minimal input, cleans leftovers, Steam + Windows Store apps, Apache 2.0, Windows only (v6: Windows 10+). Repo says looking for maintainers but active. Screenshots: gh-pages assets/1.png, 4.png. '80 apps' is the intern's story, not a tool claim.",
+  "post_date": "2026-12-10",
+  "nuelink_post_id": 5482819
  }
 ]
