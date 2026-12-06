@@ -337,6 +337,34 @@
   "stars_at_planning": 13239,
   "task": "An open-source robot vacuum you can build and fix yourself.",
   "cta_word": "ROBOT",
-  "status": "planned"
+  "status": "skipped",
+  "stars_at_run": 13330,
+  "note": "Skipped 2026-12-06: README says 'Not buildable yet - you can run it in simulation today'; build instructions wait for a validated BOM. A 'build your own vacuum' reel would overclaim. Revisit once buildable."
+ },
+ {
+  "ep": 25,
+  "slug": "ep25_czkawka",
+  "repo": "qarmin/czkawka",
+  "category": "Utilities",
+  "format": "6_before_after",
+  "language": "hinglish",
+  "task": "Same photo five times? One scan finds duplicates, similar photos, big files, empty folders.",
+  "cta_word": "SPACE",
+  "status": "planned",
+  "stars_at_run": 35829,
+  "note": "Replaces skipped oomwoo. README: Krokiet is the new GUI (Czkawka GTK superseded); free, open source, no ads; Linux/Windows/macOS; duplicates, similar images (different resolution/watermarks), big files, empty folders; no internet access, no stats. Code MIT, Krokiet GPL-3.0-only. Screenshot: README Krokiet image."
+ },
+ {
+  "ep": 26,
+  "slug": "ep26_bcuninstaller",
+  "repo": "Klocman/Bulk-Crap-Uninstaller",
+  "category": "Windows",
+  "format": "4_relatable_dard",
+  "language": "hinglish",
+  "task": "80 apps on the laptop, half never opened. Remove them in bulk.",
+  "cta_word": "UNINSTALL",
+  "status": "planned",
+  "stars_at_run": 23033,
+  "note": "README: free program uninstaller, removes many apps with minimal input, cleans leftovers, Steam + Windows Store apps, Apache 2.0, Windows only (v6: Windows 10+). Repo says looking for maintainers but active. Screenshots: gh-pages assets/1.png, 4.png. '80 apps' is the intern's story, not a tool claim."
  }
 ]
