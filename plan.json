@@ -382,6 +382,6 @@
   "task": "Type 3 letters, the full address writes itself (text expander, works in almost any app).",
   "cta_word": "TYPE",
   "status": "planned",
-  "note": "Planned 2026-12-07. README facts: cross-platform text expander (Windows, macOS, Linux), privacy-first 100% local no tracking, works with almost any program, emoji/date/code snippets, GPL-3.0; last commit 2026-11-30. Script in episodes/ep27_espanso/script.json. 2026-12-07 run blocked: AI Studio generated the voice (31 s, Puck/Fenrir, account rianinfotech0201 - the only one signed in, Pro plan, 'No API key selected') but the Download click saved nothing to ~/Downloads/RianInfotech/Content/claudeVideoAssets/ (Chrome download location or a save prompt)."
+  "note": "Planned 2026-12-07. README facts: cross-platform text expander (Windows, macOS, Linux), privacy-first 100% local no tracking, works with almost any program, emoji/date/code snippets, GPL-3.0; last commit 2026-11-30. Script in episodes/ep27_espanso/script.json. 2026-12-07 run blocked: AI Studio generated the voice (31 s, Puck/Fenrir, account rianinfotech0201 - the only one signed in, Pro plan, 'No API key selected') but the Download click saved nothing to ~/Downloads/RianInfotech/Content/claudeVideoAssets/ (Chrome download location or a save prompt). 2026-12-12 run blocked at step 0: Nuelink connector sign-in refused (needs re-auth in claude.ai connector settings); queue not checked, nothing built."
  }
 ]
